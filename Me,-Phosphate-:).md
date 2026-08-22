@@ -1,3 +1,4 @@
+# Me
 I'm Sulfur, Phosphate, whatever the hell you know me as. This wiki serves as a place to help people with little to no knowledge in programming or the technical side of Space Station 14. I gave too much care into my technical writing courses at my university and I have the urge to spread tutorials and guides to people who were once clueless like I once was. 
 
 Also I probably won't make videos on guides. Theres a lot of really good ones out there that I'm too lazy to check, but I can't be fucked to pause, skip, rewind a video just to make sure I'm hitting the right video. The most this will have is maybe a GIF to help show what I'm trying to help on doing.
