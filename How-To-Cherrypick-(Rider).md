@@ -66,7 +66,9 @@ Ensure you are on a new branch away from master. Once you are, you can press the
 <img width="1049" height="694" alt="image" src="https://github.com/user-attachments/assets/96723762-52df-4150-a1fe-54149845deaa" />
 
 If both options yield an error and does not cherrypick the files, you may need to manually cherrypick each commit from the file changed menu.
+
 <img width="513" height="346" alt="image" src="https://github.com/user-attachments/assets/2ea00de9-1784-4539-ad87-ace9a08e9f66" />
+
 You will need to cherrypick for each individual "change group" top to bottom. 
 
 
